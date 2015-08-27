@@ -1,0 +1,4 @@
+- [X] Dynamic Type (Can be Resized After Definition)
+- [X] Type Agnostic (Can Hold any Type of Variable)
+- [ ] Optimizable (Can Optimize for Circumstances)
+- [X] Non-Uniform (Must Hold All of the Same Variable)
