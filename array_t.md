@@ -5,4 +5,31 @@ The `array_t` type is essentially a vector, or dynamic array with agnostic unifo
 - [X] Optimizable (Can Optimize for Circumstances)
 - [ ] Non-Uniform (Must Hold All of the Same Variable)
 
-## `array_t` API
+## The `array_t` API
+
+[Initializing an array_t]()
+
+[Append Items to an array_t]()
+
+[Set Value at index in an `array_t`]()
+
+[Get Value from an `array_t`]()
+
+[Concatenate Two `array_t`'s]()
+
+[Insert a value into an `array_t`]()
+
+[Delete an Index in a `array_t`]()
+
+[Pop a Value from an `array_t`]()
+
+[Promote a C Array to `array_t`]()
+
+[Demote an `array_t` to a C Array]()
+
+[Release an `array_t`]()
+
+[Retrieve an `array_t`'s length]()
+
+[Retrieve an `array_t`'s type]()
+ 
