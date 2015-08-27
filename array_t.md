@@ -5,3 +5,4 @@ The `array_t` type is essentially a vector, or dynamic array with agnostic unifo
 - [X] Optimizable (Can Optimize for Circumstances)
 - [ ] Non-Uniform (Must Hold All of the Same Variable)
 
+## `array_t` API
