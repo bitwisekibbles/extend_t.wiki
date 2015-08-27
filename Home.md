@@ -17,3 +17,11 @@ You can include as many types as you wish in one project. Each type by default o
 ```C
 #include "extend.h"
 ```
+
+### Building with `extend_t`
+
+To build with `extend_t`, just issue the command:
+```shell
+$ gcc {your project files} {%type%.c}
+```
+along with whatever flags you use to build your project. For each type, you need to add the type name (without the `_h`) with the `.c` extension.
